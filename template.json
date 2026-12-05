@@ -1,5 +1,5 @@
 {
-  "name": "Node-RED 5.0 Low-Code Automation (Login, Persistent Volume)",
+  "name": "Node-RED Low-Code Automation (Login, Persistent Volume)",
   "idSeed": "Node-RED 5.0 Low-Code Automation (Login, Persistent Volume)",
   "description": "Flow-based automation editor with admin login, saved flows and nodes.",
   "category": "Automation",

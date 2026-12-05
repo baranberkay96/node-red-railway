@@ -1,6 +1,6 @@
-# Node-RED 5.0 Low-Code Automation (Login, Persistent Volume): composer spec
+# Node-RED Low-Code Automation (Login, Persistent Volume): composer spec
 
-Listing name: **Node-RED 5.0 Low-Code Automation (Login, Persistent Volume)**
+Listing name: **Node-RED Low-Code Automation (Login, Persistent Volume)**
 Description (69 chars): Flow-based automation editor with admin login, saved flows and nodes.
 Category: Automation. Icon: `https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/node-red.svg`
 Repository: `baranberkay96/node-red-railway` (this folder is the repo root).
